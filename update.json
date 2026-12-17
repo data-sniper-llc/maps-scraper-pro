@@ -1,23 +1,23 @@
 {
-  "version": "1.6.6-14",
-  "notes": "Release v1.6.6-14",
-  "pub_date": "2026-11-15T12:34:20.593Z",
+  "version": "1.6.7",
+  "notes": "Release v1.6.7",
+  "pub_date": "2026-12-17T19:22:17.425Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMzRXMW8vVGZ3aE5pZ2tVV0FRblhGRTBranJ3MkJUSzNpdzl2NFZpdVdGSWdudW44MjhlaW9LNFZGSzlsaXRWTW4rQmluSElTL1JJT015VHVjZE1CQ0VvTVFwbUdmdlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NzQ1NzEyCWZpbGU6TWFwcyBTY3JhcGVyIFByb18xLjYuNi0xNF94NjQtc2V0dXAuZXhlCkVVYUtlT0RvbHBTMEVYWktVMVRqcDl6MGJ5bi90NDRqc0g3TS9rMFhIeStNbWk5NTQ4aDBjV0xwVFpGZVc3RDJHYWowU1dXaktOVmRBQzlHelhNVkNRPT0K",
-      "url": "https://github.com/data-sniper-llc/maps-scraper-pro/releases/download/v1.6.6-14/Maps.Scraper.Pro_1.6.6-14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMzRXMW8vVGZ3aEQwV2U4ZFg1NEJyRFhicGE5TDhONHdxdDlqYmVzQnI5aXErR0llc3RXRFRtVi9ucCtKRDBuRmdHeEF4Y25GLzFOdFhKT21WUmFPN3lhaDZ2aTZEdlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM0OTk1CWZpbGU6TWFwcyBTY3JhcGVyIFByb18xLjYuN194NjQtc2V0dXAuZXhlClJKVzlHSUVFSmVlMHhoRmZNazRLRlQrV2IxTnIxOFhNQTVxTE43REZ6bGJKTm9KY2hYSzNDV2JZS3lGNkVaa0g1clRxRi9peWhtTGtqa3ZLaVBBUUJRPT0K",
+      "url": "https://github.com/data-sniper-llc/maps-scraper-pro/releases/download/v1.6.7/Maps.Scraper.Pro_1.6.7_x64-setup.exe"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMzRXMW8vVGZ3aEhVQ0l6ckV0eXJGVzZlVGZzUnprN0VMbklUN1BGek8zNVRhcnJUck5RVE9JYnU3TjRVbGQ1Skpwb0l4Vkx6SUVtYkhUZDhsNGlLNTJoa3dLek03R1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NzQ1NDc4CWZpbGU6TWFwcyBTY3JhcGVyIFByby5hcHAudGFyLmd6CnhDS3V4L096Ymk2ZHhtaGgydzdHVmVjQ2gwL1EyWWdFSFh4dnVwV05tdGNvaEVCNi9WQWQ3VEJReDJpS2x1N1ZITUxZQXRCTkxmQllSUGdCUTBXQ0RnPT0K",
-      "url": "https://github.com/data-sniper-llc/maps-scraper-pro/releases/download/v1.6.6-14/Maps.Scraper.Pro.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMzRXMW8vVGZ3aEV2bXJrZ3pZNkpUeUNkTDVjWFBUc0pidEVnNi9lUUU0Ui9wNjNnTCtvVnV5SUFuK2xNVkhuZzE5YXVudlZrQWs5Q2dEMmk3TW8vUEhqY1A1RGlDeXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM0NTA0CWZpbGU6TWFwcyBTY3JhcGVyIFByby5hcHAudGFyLmd6CktGVnVNTEFLNmFHVjRqcUN1TFF3YjlqVS9SaldtTTlYclAxb3lKOW1QUmpMbVd5MEhaOGRCeEJOaXliSzRvenVvUkdnUWFTOEFMWnRHaGx0dzZtU0RRPT0K",
+      "url": "https://github.com/data-sniper-llc/maps-scraper-pro/releases/download/v1.6.7/Maps.Scraper.Pro.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMzRXMW8vVGZ3aEhVQ0l6ckV0eXJGVzZlVGZzUnprN0VMbklUN1BGek8zNVRhcnJUck5RVE9JYnU3TjRVbGQ1Skpwb0l4Vkx6SUVtYkhUZDhsNGlLNTJoa3dLek03R1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NzQ1NDc4CWZpbGU6TWFwcyBTY3JhcGVyIFByby5hcHAudGFyLmd6CnhDS3V4L096Ymk2ZHhtaGgydzdHVmVjQ2gwL1EyWWdFSFh4dnVwV05tdGNvaEVCNi9WQWQ3VEJReDJpS2x1N1ZITUxZQXRCTkxmQllSUGdCUTBXQ0RnPT0K",
-      "url": "https://github.com/data-sniper-llc/maps-scraper-pro/releases/download/v1.6.6-14/Maps.Scraper.Pro.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMzRXMW8vVGZ3aEV2bXJrZ3pZNkpUeUNkTDVjWFBUc0pidEVnNi9lUUU0Ui9wNjNnTCtvVnV5SUFuK2xNVkhuZzE5YXVudlZrQWs5Q2dEMmk3TW8vUEhqY1A1RGlDeXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM0NTA0CWZpbGU6TWFwcyBTY3JhcGVyIFByby5hcHAudGFyLmd6CktGVnVNTEFLNmFHVjRqcUN1TFF3YjlqVS9SaldtTTlYclAxb3lKOW1QUmpMbVd5MEhaOGRCeEJOaXliSzRvenVvUkdnUWFTOEFMWnRHaGx0dzZtU0RRPT0K",
+      "url": "https://github.com/data-sniper-llc/maps-scraper-pro/releases/download/v1.6.7/Maps.Scraper.Pro.app.tar.gz"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMzRXMW8vVGZ3aExZSVhFZld3UUZOK2x5UkpkRjM2aEhuRkY0NlJCeGRJZmhRWXNIQndFU01BTytSQ1BZT1V5UjEwYlhwZFAwelJsWXJ2Y1VQUVhjT2JMald3RllpWlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NzQ2MDE1CWZpbGU6TWFwcyBTY3JhcGVyIFByb18xLjYuNi0xNF9hbWQ2NC5BcHBJbWFnZQpHd2hGWTRFZnFFZFA1SGplbEs4WFlHWTMraXZTbnZSeDlFTFRZZ1pyVDFZSm5DMkNJWWlXSDF1MHQ0T3U1dVVPb0VzUEZpSU43Mzg4dVk3K2FxbURBQT09Cg==",
-      "url": "https://github.com/data-sniper-llc/maps-scraper-pro/releases/download/v1.6.6-14/Maps.Scraper.Pro_1.6.6-14_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMzRXMW8vVGZ3aENNcFFpUG4yMjZaR1dLOWtTOEpRNFY4blg5eXBsN3l1V2gwNEJTWHlXNWRiOFdISkw3TXk0RnU2RXBQNjFwV1hsNzlzS3l4czJjUlAreXQ4SHliQ1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM1MjY1CWZpbGU6TWFwcyBTY3JhcGVyIFByb18xLjYuN19hbWQ2NC5BcHBJbWFnZQpFSU10a0s0VGgxdHJmWkJ6K2JYSkhRRXF2NEp2aHlGRStHOHl3aXdZd0ZzRHRGU2pSbHBMTUVEZVBQMklNRE01WU1JTjlvSzI3K21FelptUVBIRG9CUT09Cg==",
+      "url": "https://github.com/data-sniper-llc/maps-scraper-pro/releases/download/v1.6.7/Maps.Scraper.Pro_1.6.7_amd64.AppImage"
     }
   }
 }
